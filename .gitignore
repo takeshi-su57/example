@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+*.tsbuildinfo
+
+# local builds of the ck-exec crates (the platform builds them from source)
+exec/target/
+exec/Cargo.lock
+
+# the Studio agent harness, copied from @crowdedkingdoms/crowdy-dsh by
+# scripts/copy-dsh-web.mjs before every dev/build (see docs/HOSTING.md)
+public/dsh/
+
+# the game's Studio playbook, copied from CONSTRUCT_PLAYBOOK_DIR by
+# scripts/copy-playbook.mjs before every dev/build
+public/playbook/
+
+# local environment (never commit an app id or credentials)
+.env
+.env.local
+.env.*.local
+
+# local runners and scratch (fake buddy, one-off prompts). Not part of the app.
+/local/
+
+# test artifacts
+test-results/
+playwright-report/
+coverage/
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
